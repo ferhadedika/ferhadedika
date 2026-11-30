@@ -1,4 +1,4 @@
-<img src="assets/banner.png" width="100%" alt="Ferhad Edika Putra: Data Analysis, Full-Stack Development, Supply Chain"/> <div align="center">
+<img src="banner.png" width="100%" alt="Ferhad Edika Putra: Data Analysis, Full-Stack Development, Supply Chain"/> <div align="center">
 Data is messy. I make it useful.
 
 Big Data Analytics grad from Universiti Teknologi PETRONAS building forecasting models, dashboards and full-stack apps that people can actually open and use.
